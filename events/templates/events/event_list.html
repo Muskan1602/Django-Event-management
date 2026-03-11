@@ -1,0 +1,13 @@
+<h1>Event List</h1>
+
+<a href="/create/">Create Event</a>
+
+<ul>
+{% for event in events %}
+    <li>
+        {{ event.name }} - {{ event.location }}
+        <a href="/update/{{ event.id }}/">Edit</a>
+        <a href="/delete/{{ event.id }}/">Delete</a>
+    </li>
+{% endfor %}
+</ul>
